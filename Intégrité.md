@@ -1,0 +1,2 @@
+Si votre intégrité devient critiquement faible votre peuple commencera à se dissoudre car de plus en plus de ses membres finiront par suivre d'autres voies de coutume et de religion et ne feront dans les faits plus partie de votre peuple.
+C'est le cas des nombreux peuples polythéistes païens absorbés ou anéantis par le christianisme ou l'Islam.

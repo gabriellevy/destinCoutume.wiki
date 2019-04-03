@@ -1,0 +1,22 @@
+Les caractéristiques primordiales de votre peuple au niveau coutume donc. ces caractéristiques sont essentiellement (uniquement?) changées par les commandements que vous choisissez et ce sont ensuite elles qui vont affecter toutes les caractéristiques du peuple et déterminer son destin en conjonction avec des événements aléatoires.
+## Structure
+ - id (chaîne de caractère)
+ - nom
+ - description
+
+## Liste : 
+ - [Intégrité](Intégrité) : probablement la plus importante car elle conditionne le fait que votre peuple reste soudé et ne disparaîtra pas au moindre coup dur. Les commandements insistant particulièrement sur le groupe ou sur la résistance aux coups durs amélioreront l'intégrité. Exemples : Les hindouistes, les juifs, les chrétiens, ont une intégrité particulièrement forte.
+
+ - Ouverture
+
+- Agressivité
+
+- Cruauté
+
+- Sociabilité : à quel point ce peuple est poussé à interagir avec les autres peuples et à les respecter
+
+- Courage
+
+- Détermination
+
+- Cupidité
