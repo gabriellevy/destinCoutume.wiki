@@ -19,3 +19,9 @@ Si Sociabilité > 4 && Agressivité < -1
 
 Peu après, leur trahison trouva des imitateurs. L'irruption de Pyrrhus en Italie et les forces qu'avaient sur mer les Carthaginois, ayant jeté la crainte et l'épouvante parmi les Rhégiens, ils implorèrent la protection et le secours des Romains. Ceux-ci vinrent au nombre de quatre mille sous la conduite de Decius Campanus. Pendant quelque temps, ils gardèrent fidèlement la ville, mais éblouis de ses agréments et des richesses des citoyens, ils firent alliance avec eux, comme avaient fait les Campaniens avec les Messinois, chassèrent une partie des habitants, égorgèrent l'autre, et se rendirent maîtres de la ville."
 => le niveau d'indépendance du peuple passe à -10 (complètement dominé et sous occupation)
+
+ - Si la ville a **maritime >=1** : **Débarquement de pillards**
+Si agressivité >= 3 & Marins>=2 les pillards sont repoussés, poursuivis sur les mers et exterminés
+Si agressivité >= 3 les pillards sont repoussés
+Si agressivité >=1 La ville est pillée, de nombreuses femmes enlevées en esclaves. Les hommes se sont bravement battus jusqu'à ce que les pillards se décident à fuir avec leur butin.
+La ville est pillée, de nombreuses femmes enlevées en esclaves. Les hommes se sont enfuis en emportant ce qu'ils pouvaient en attendant la fin du pillage
