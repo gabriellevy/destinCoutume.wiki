@@ -8,7 +8,7 @@
 Pannonie, Rhétie, Carthage, Palestine
 
 ## Hommes
- Antalcide, Hannon, Denys, Pyrrhus, Agathoclès, Decius Campanus, Artémidore, Himilcon, Hiéron, Leptinus, Magon, Appius Claudius, Tuiston, Mannus, Hercule, Héraklès, Hamilcar, Melcarth, Hasdrubal, Baal, Hannibal, Moloch, Melech, Denys, Timoléon, Agathoclès, Hiéron, Hannon, Rostar
+ Antalcide, Hannon, Denys, Pyrrhus, Agathoclès, Decius Campanus, Artémidore, Himilcon, Hiéron, Leptinus, Magon, Appius Claudius, Tuiston, Mannus, Hercule, Héraklès, Hamilcar, Melcarth, Hasdrubal, Baal, Hannibal, Moloch, Melech, Denys, Timoléon, Agathoclès, Hiéron, Hannon, Rostar, Pyrrhus, Hamilcar Barca, Hannibal Barca, 
 
 ## Femmes
 Véléda, Aurinie, Astarté, Aschera, Tanith, Mylitta
