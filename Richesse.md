@@ -1,5 +1,8 @@
 
 
 ## Exemples
-La guerre ne doit être entreprise que quand les bénéfices outrepassent très largement les gains.
+ - La guerre ne doit être entreprise que quand les bénéfices outrepassent très largement les gains.
 cupidité +2
+
+ - Les bonnes affaires se trouvent de l'autre côté des flots.
+Cupidité +2, Marins +2, Curiosité +1
