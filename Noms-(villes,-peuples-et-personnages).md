@@ -8,10 +8,10 @@
 Pannonie, Rhétie, Carthage, Palestine
 
 ## Hommes
- Antalcide, Hannon, Denys, Pyrrhus, Agathoclès, Decius Campanus, Artémidore, Himilcon, Hiéron, Leptinus, Magon, Appius Claudius, Tuiston, Mannus, Hercule, Héraklès, Melcarth, Hasdrubal, Baal, Moloch, Melech, Denys, Timoléon, Agathoclès, Hiéron, Hannon, Rostar, Pyrrhus, Hamilcar Barca, Hannibal Barca, 
+ Antalcide, Hannon, Denys, Pyrrhus, Agathoclès, Decius Campanus, Artémidore, Himilcon, Hiéron, Leptinus, Magon, Appius Claudius, Tuiston, Mannus, Hercule, Héraklès, Melcarth, Hasdrubal, Baal, Moloch, Melech, Denys, Timoléon, Agathoclès, Hiéron, Hannon, Rostar, Pyrrhus, Hamilcar Barca, Hannibal Barca, Scipion, Massinissa, Scyphax
 
 ## Femmes
-Véléda, Aurinie, Astarté, Aschera, Tanith, Mylitta
+Véléda, Aurinie, Astarté, Aschera, Tanith, Mylitta, Sophonisbe
 
 ## Fleuves
  - Rhin
