@@ -13,6 +13,7 @@ Domaines :
 
 [Sociabilité](Sociabilité) (rapports humains de tous les jours à l'intérieur peuple et avec les peuples de l'extérieur
 
+[Connaissance](Connaissance) science, géographie, curiosité
 
 # Structure
  - id (chaîne de caractère)
