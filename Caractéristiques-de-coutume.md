@@ -4,7 +4,7 @@ Les caractéristiques primordiales de votre peuple au niveau coutume donc. ces c
  - nom
  - description
 
-## Liste : 
+## Liste (des caracs déjà ajoutées au jeu): 
  - [Intégrité](Intégrité) : probablement la plus importante car elle conditionne le fait que votre peuple reste soudé et ne disparaîtra pas au moindre coup dur. Les commandements insistant particulièrement sur le groupe ou sur la résistance aux coups durs amélioreront l'intégrité. Exemples : Les hindouistes, les juifs, les chrétiens, ont une intégrité particulièrement forte.
 
 - Stabilité : représente la stabilité du gouvernement et des lois. Si elle est très faible les guerres civiles risqueront d'apparaître ainsi que des révolutions
