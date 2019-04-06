@@ -9,13 +9,11 @@ Les caractéristiques primordiales de votre peuple au niveau coutume donc. ces c
 
 - Stabilité : représente la stabilité du gouvernement et des lois. Si elle est très faible les guerres civiles risqueront d'apparaître ainsi que des révolutions
 
- - Ouverture
-
 - Agressivité
 
 - Cruauté
 
-- Sociabilité : à quel point ce peuple est poussé à interagir avec les autres peuples et à les respecter
+- Sociabilité : à quel point ce peuple est poussé à interagir avec les autres peuples et à se faire aimer par eux
 
 - Courage
 
