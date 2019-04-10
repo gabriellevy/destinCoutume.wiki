@@ -22,3 +22,5 @@ Les caractéristiques primordiales de votre peuple au niveau coutume donc. ces c
 - Cupidité
 
 - Marins : si le peuple a une affinité avec la mer
+
+- Curiosité : tendance à faire des recherches à tous les niveaux. Indispensable à la science et l'exploration
