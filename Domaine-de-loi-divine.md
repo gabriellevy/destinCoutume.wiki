@@ -15,6 +15,8 @@ Domaines :
 
 [Connaissance](Connaissance) science, géographie, curiosité
 
+[Métaphysique](Métaphysique)
+
 # Structure
  - id (chaîne de caractère)
  - nom
