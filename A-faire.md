@@ -1,6 +1,5 @@
 finaliser la lecture d'effets venant de la bdd avec les tables/fonctions qui restent : 
-        /*this->ChargerChoix();
-        this->ChargerConditions();
+        /*this->ChargerConditions();
         this->FonctionsModifsProba();
         this->FonctionsSetCarac();
         this->FonctionsCallbacks();*/
