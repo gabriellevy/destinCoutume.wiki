@@ -1,9 +1,3 @@
-finaliser la lecture d'effets venant de la bdd avec les tables/fonctions qui restent : 
-        /*this->ChargerConditions();
-        this->FonctionsModifsProba();
-        this->FonctionsSetCarac();
-        this->FonctionsCallbacks();*/
-
 Assimiler les événements de coutume et le système d'effets/événements de Destin 
 
 Arranger/finir la saisie de commandement
