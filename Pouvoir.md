@@ -6,9 +6,12 @@ Agressivité + 3, Ouverture -2, Cruauté + 1
 
 - Les généraux s'étant montrés indigne de leur charge seront crucifiés"
 Agressivité + 1, Cruauté+2, Détermination+1
+(Carthaginois)
 
 - Le soldat fait prisonnier se déshonore et ne mérite aucune pitié.
 Agressivité + 1, Cruauté+2, Détermination+2
+(Japonais)
 
 - Ton roi est ton Dieu.
 Intégrité +2, Stabilité + 2
+(Perses)
