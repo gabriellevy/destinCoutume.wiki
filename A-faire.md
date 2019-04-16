@@ -8,3 +8,5 @@ Assimiler le choix de commandements aux choix de destin
 
 Enregistrement de commandement dans la base de données
  - définir les champs de caracCoutume à valeur 0 par défaut et forcés à nombre entier
+
+Système de génèse de peuple (je crois avoir détaillé ça dans le cahier...?)
