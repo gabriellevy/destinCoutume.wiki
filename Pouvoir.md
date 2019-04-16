@@ -31,4 +31,4 @@ Courage +3, Fécondité -1, Intégrité +1
 Courage+2, Intégrité+1, Ambition+1, Agressivité+1
 
 - C'est à vos yeux paresse et lâcheté que d'acquérir par la sueur ce que vous pouvez vous procurer par le sang.
-Agressivité+3
+Agressivité+3, Courage+1
