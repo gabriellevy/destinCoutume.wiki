@@ -13,3 +13,7 @@ courage +2
 
 - Le Dieu [Nom] protégera votre peuple si vous lui sacrifiez l'être humain qui vous est le plus cher.
 intégrité + 2, cruauté + 1, détermination + 1
+
+- Emprisonner les dieux dans des murailles, ou les représenter sous une forme humaine, semble aux Germains trop peu digne de la grandeur céleste. Ils consacrent des bois touffus, de sombres forêts ; et, sous les noms de divinités, leur respect adore dans ces mystérieuses solitudes ce que leurs yeux: ne voient pas.
+Intégrité + 2, Cupidité -1
+
