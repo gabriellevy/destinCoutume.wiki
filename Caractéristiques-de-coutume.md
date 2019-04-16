@@ -15,9 +15,9 @@ Les caractéristiques primordiales de votre peuple au niveau coutume donc. ces c
 
 - Sociabilité : à quel point ce peuple est poussé à interagir avec les autres peuples et à se faire aimer par eux
 
-- Courage
+- Courage : résistance à la peur, qu'elle soit dans la bataille ou autre
 
-- Détermination
+- Détermination : tendance à s'obstiner et se renforcer malgré les revers. Différente du courage car la détermination n'est pas forcément face à un danger mais plus face à la mollesse, au renoncement, à l'envie de prendre un chemin plus facile.
 
 - Cupidité
 
