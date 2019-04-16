@@ -25,6 +25,9 @@ Les caractéristiques primordiales de votre peuple au niveau coutume donc. ces c
 
 - Curiosité : tendance à faire des recherches à tous les niveaux. Indispensable à la science et l'exploration
 
+pas ajoutées : 
 - Ambition : tendance des membres du peuple à vouloir toujours plus et à entrer en concurrence entre eux et avec les autres peuples
 
 - Fécondité
+
+- Résilience : endurance générale du peuple à la souffrance et aux privations.
