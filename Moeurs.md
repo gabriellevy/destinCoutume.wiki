@@ -27,3 +27,5 @@ Intégrité +4, Sociabilité -2
 - La plus grande gloire d'une femme est d'avoir de nombreux enfants bien éduqués.
 Fécondité+3
 
+- La plus grande honte pour un guerrier est de laisser sa femme faite prisonnière.
+Courage+2, Agressivité+1
