@@ -27,5 +27,8 @@ Détermination +1, Cruauté-1, Stabilité+2, Intégrité+2
 Courage +3, Fécondité -1, Intégrité +1
 (Germains)
 
-- Les princes combattent pour la victoire, les compagnons pour le prince. Le défendre, le couvrir de son corps, rapporter à sa gloire ce qu'on fait soi-même de beau, voilà le premier serment d'u guerrier.
+- Les princes combattent pour la victoire, les compagnons pour le prince. Le défendre, le couvrir de son corps, rapporter à sa gloire ce qu'on fait soi-même de beau, voilà le premier serment d'un guerrier.
 Courage+2, Intégrité+1, Ambition+1, Agressivité+1
+
+- C'est à vos yeux paresse et lâcheté que d'acquérir par la sueur ce que vous pouvez vous procurer par le sang.
+Agressivité+3
