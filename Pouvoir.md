@@ -15,3 +15,7 @@ Agressivité + 1, Cruauté+2, Détermination+2
 - Ton roi est ton Dieu.
 Intégrité +2, Stabilité + 2
 (Perses)
+
+- Un grand chef l'est par le mérite et il mène par l'exemple.
+Détermination+1, Concurrence+2
+(Germains)
