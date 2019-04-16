@@ -26,3 +26,6 @@ Détermination +1, Cruauté-1, Stabilité+2, Intégrité+2
 - Dans la mêlée, Les femmes portent aux combattants de la nourriture, des soins et des exhortations.
 Courage +3, Fécondité -1, Intégrité +1
 (Germains)
+
+- Les princes combattent pour la victoire, les compagnons pour le prince. Le défendre, le couvrir de son corps, rapporter à sa gloire ce qu'on fait soi-même de beau, voilà le premier serment d'u guerrier.
+Courage+2, Intégrité+1, Ambition+1, Agressivité+1
