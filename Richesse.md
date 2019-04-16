@@ -12,3 +12,6 @@ Résilience+2
 
 - Vos villes doivent être les plus somptueuses du monde.
 Ambition+2
+
+- Mieux vaut traiter avec un ennemi que le combattre.
+Cupidité+1, Fécondité+1
