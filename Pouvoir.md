@@ -21,3 +21,8 @@ Détermination+1, Ambition+2
 
 - Punir, emprisonner, frapper même n'est permis qu'aux prêtres ; ainsi les châtiments perdent leur amertume, et ils semblent ordonnés, non par le chef, mais par le dieu.
 Détermination +1, Cruauté-1, Stabilité+2, Intégrité+2
+(Germains)
+
+- Dans la mêlée, Les femmes portent aux combattants de la nourriture, des soins et des exhortations.
+Courage +3, Fécondité -1, Intégrité +1
+(Germains)
