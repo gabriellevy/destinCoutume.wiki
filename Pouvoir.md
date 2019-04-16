@@ -1,8 +1,7 @@
-
 ## Exemples : 
 
 - La pitié est signe de faiblesse.
-Agressivité + 3, Ouverture -2, Cruauté + 1
+Agressivité + 3, Ouverture -2, Cruauté + 2
 
 - Les généraux s'étant montrés indigne de leur charge seront crucifiés"
 Agressivité + 1, Cruauté+2, Détermination+1
@@ -17,5 +16,8 @@ Intégrité +2, Stabilité + 2
 (Perses)
 
 - Un grand chef l'est par le mérite et il mène par l'exemple.
-Détermination+1, Concurrence+2
+Détermination+1, Ambition+2
 (Germains)
+
+- Punir, emprisonner, frapper même n'est permis qu'aux prêtres ; ainsi les châtiments perdent leur amertume, et ils semblent ordonnés, non par le chef, mais par le dieu.
+Détermination +1, Cruauté-1, Stabilité+2, Intégrité+2
