@@ -1,7 +1,5 @@
 
 
-
-
 ## Liste
 
 N'épousez que ceux de votre foi.
@@ -35,3 +33,6 @@ Fécondité+3
 
 - La plus grande honte pour un guerrier est de laisser sa femme faite prisonnière.
 Courage+2, Agressivité+1
+
+- Point de pardon pour celle qui prostitue publiquement son honneur : ni beauté, ni âge, ni richesses ne lui feraient trouver un époux.
+Stabilité famille +2
