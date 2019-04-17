@@ -46,3 +46,6 @@ Stabilité famille +2
 
 - Ne mariez que des vierges. La limite est posée une fois pour toutes à l'espérance et au voeu de l'épouse ; elle prend un seul époux, comme elle a un seul corps, une seule vie, afin que sa pensée ne voie rien au delà, que son coeur ne soit tenté d'aucun désir nouveau, qu'elle aime son mariage et non pas un mari.
 Stabilité famille +3, Fécondité-1, Patriarchie+1
+
+- Le fils d'une soeur est aussi cher à son oncle qu'à son père
+Stabilité famille +2
