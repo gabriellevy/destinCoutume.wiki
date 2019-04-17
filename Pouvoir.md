@@ -29,6 +29,12 @@ Courage +3, Fécondité -1, Intégrité +1
 
 - Les princes combattent pour la victoire, les compagnons pour le prince. Le défendre, le couvrir de son corps, rapporter à sa gloire ce qu'on fait soi-même de beau, voilà le premier serment d'un guerrier.
 Courage+2, Intégrité+1, Ambition+1, Agressivité+1
+(Germains)
 
 - C'est à vos yeux paresse et lâcheté que d'acquérir par la sueur ce que vous pouvez vous procurer par le sang.
 Agressivité+3, Courage+1
+(Germains)
+
+- Un homme ne mérite de se raser et couper les cheveux qu'après avoir tué un ennemi. Le lâche qui fuit la guerre conservera cet extérieur hideux.
+Agressivité +2, Courage+1, Détermination +1
+(Germains)
