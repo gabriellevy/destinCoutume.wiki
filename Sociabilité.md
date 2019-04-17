@@ -16,3 +16,8 @@ Intégrité +3 Sociabilité -2
 - Connus ou inconnus ont les mêmes droits à l'hospitalité.
 Sociabilité+3, Richesse-1
 (Germains)
+
+- Boire des journées et des nuits entières n'est une honte pour personne. Il n'est pas de moment où les âmes soient plus ouvertes aux inspirations de la franchise ou à l'enthousiasme de la gloire et c'est pourquoi vous y résoudrez la réconciliation des ennemis, l'alliance des familles, le choix des chefs, la paix, la guerre.
+Sociabilité+1, Intégrité+1, 
+(Germains)
+
