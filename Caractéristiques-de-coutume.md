@@ -31,3 +31,5 @@ pas ajoutées :
 - Fécondité
 
 - Résilience : endurance générale du peuple à la souffrance et aux privations.
+
+- Stabilité famille :plus cette stabilité est haute moins il y a de divorces et plus les gens prennent soin de leur famille
