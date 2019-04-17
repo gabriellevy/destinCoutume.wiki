@@ -43,3 +43,6 @@ Courage+2, Agressivité+1
 - Point de pardon pour celle qui prostitue publiquement son honneur : ni beauté, ni âge, ni richesses ne lui feraient trouver un époux.
 Stabilité famille +2
 (Germains)
+
+- Ne mariez que des vierges. La limite est posée une fois pour toutes à l'espérance et au voeu de l'épouse ; elle prend un seul époux, comme elle a un seul corps, une seule vie, afin que sa pensée ne voie rien au delà, que son coeur ne soit tenté d'aucun désir nouveau, qu'elle aime son mariage et non pas un mari.
+Stabilité famille +3, Fécondité-1, Patriarchie+1
