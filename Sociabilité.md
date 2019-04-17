@@ -21,3 +21,6 @@ Sociabilité+3, Richesse-1
 Sociabilité+1, Intégrité+1, 
 (Germains)
 
+- La parole donnée est sacrée.
+Détermination+2
+(germains, perses)
