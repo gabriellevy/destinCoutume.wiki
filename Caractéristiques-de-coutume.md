@@ -33,3 +33,5 @@ pas ajoutées :
 - Résilience : endurance générale du peuple à la souffrance et aux privations.
 
 - Stabilité famille :plus cette stabilité est haute moins il y a de divorces et plus les gens prennent soin de leur famille
+
+- Patriarchie : plus cette carac est haute plus les hommes dominent dans la famille et le peuple en général. Si elle est négative ce sont les femmes qui ont la haute main.
