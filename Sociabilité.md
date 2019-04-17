@@ -12,3 +12,7 @@ Intégrité +1 Sociabilité+1
 - La vie des étrangers pèse moins que celle d'un animal.
 Intégrité +3 Sociabilité -2
 (carthaginois, juifs)
+
+- Connus ou inconnus ont les mêmes droits à l'hospitalité.
+Sociabilité+3, Richesse-1
+(Germains)
