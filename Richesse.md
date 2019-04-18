@@ -19,3 +19,6 @@ Cupidité+1, Fécondité+1
 - Tenez vous à l'écart de la corruption véhiculée par le théâtre.
 Stabilité+1, Stabilité famille+1
 
+- Ce n'est pas le plus âgé mais le plus intrépide qui doit hériter des chevaux et des armes de son père.
+Courage+2
+(Tenctères)
