@@ -38,3 +38,6 @@ Agressivité+3, Courage+1
 - Un homme ne mérite de se raser et couper les cheveux qu'après avoir tué un ennemi. Le lâche qui fuit la guerre conservera cet extérieur hideux.
 Agressivité +2, Courage+1, Détermination +1
 (Germains)
+
+- Si tu veux la paix, prépare la guerre.
+Détermination+2 (==> comment signifier la force sans agressivité ?=> +1 carac ?)
