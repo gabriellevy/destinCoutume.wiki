@@ -41,3 +41,7 @@ Agressivité +2, Courage+1, Détermination +1
 
 - Si tu veux la paix, prépare la guerre.
 Détermination+2 (==> comment signifier la force sans agressivité ?=> +1 carac ?)
+
+- Vienne l'heure des combats; modération, probité, sont les vertus de qui sera le plus fort.
+Agressivité+2, détermination+1
+(Germains)
