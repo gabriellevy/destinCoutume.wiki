@@ -6,9 +6,11 @@ cupidité +2
 
 - Les bonnes affaires se trouvent de l'autre côté des flots.
 Cupidité +2, Marins +2, Curiosité +1
+(carthaginois)
 
 - Ne bâtissez pas de villes.
 Résilience+2
+(Germains, Mongols)
 
 - Vos villes doivent être les plus somptueuses du monde.
 Ambition+2
@@ -18,6 +20,7 @@ Cupidité+1, Fécondité+1
 
 - Tenez vous à l'écart de la corruption véhiculée par le théâtre.
 Stabilité+1, Stabilité famille+1
+(Germains)
 
 - Ce n'est pas le plus âgé mais le plus intrépide qui doit hériter des chevaux et des armes de son père.
 Courage+2
