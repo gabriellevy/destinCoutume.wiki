@@ -2,7 +2,7 @@
  - Aïgos-Potamos, Carthage, Leuctres, Rhégion, Delphes, Messine, Syracuse, Gadès, Pélore, Synes
 
 ## Peuples + pays
-
+Les Peucins, les Vénèdes et les Fennes, Bastarnes, Helluses et les Osiones
 
 ## Région
 Pannonie, Rhétie, Carthage, Palestine
