@@ -8,10 +8,10 @@ Peucins, Vénèdes, Fennes, Bastarnes, Helluses, Osiones, Parthes, Syriens, Phoc
 Pannonie, Rhétie, Carthage, Palestine, Scythie, 
 
 ## Hommes
- Antalcide, Hannon, Denys, Pyrrhus, Agathoclès, Decius Campanus, Artémidore, Himilcon, Hiéron, Leptinus, Magon, Appius Claudius, Tuiston, Mannus, Hercule, Héraklès, Melcarth, Hasdrubal, Baal, Moloch, Melech, Denys, Timoléon, Agathoclès, Hiéron, Hannon, Rostar, Pyrrhus, Hamilcar Barca, Hannibal Barca, Scipion, Massinissa, Scyphax, Démophon, Thésée, Philippe, Dercyllide, Conon, Tissapherne, Séleucus, Antiochus, Xerxès, Ninus, Sésostris, Tanaüs, Zoroastre, Ninyas, Sardanapale, Arbaces, Assurbanipal, 
+ Antalcide, Hannon, Denys, Pyrrhus, Agathoclès, Decius Campanus, Artémidore, Himilcon, Hiéron, Leptinus, Magon, Appius Claudius, Tuiston, Mannus, Hercule, Héraklès, Melcarth, Hasdrubal, Baal, Moloch, Melech, Denys, Timoléon, Agathoclès, Hiéron, Hannon, Rostar, Pyrrhus, Hamilcar Barca, Hannibal Barca, Scipion, Massinissa, Scyphax, Démophon, Thésée, Philippe, Dercyllide, Conon, Tissapherne, Séleucus, Antiochus, Xerxès, Ninus, Sésostris, Tanaüs, Zoroastre, Ninyas, Sardanapale, Arbaces, Assurbanipal, Astyage, Cambyse, Harpagus, 
 
 ## Femmes
-Véléda, Aurinie, Astarté, Aschera, Tanith, Mylitta, Sophonisbe, Sémiramis, 
+Véléda, Aurinie, Astarté, Aschera, Tanith, Mylitta, Sophonisbe, Sémiramis, Spacos, 
 
 ## Fleuves
  - Rhin
