@@ -12,11 +12,11 @@ Agressivité + 1, Cruauté+2, Détermination+2
 (Japonais)
 
 - Ton roi est ton Dieu.
-Intégrité +2, Stabilité + 2
+Intégrité +2, Stabilité + 2, Despotisme +3
 (Perses)
 
 - Un grand chef l'est par le mérite et il mène par l'exemple.
-Détermination+1, Ambition+2
+Détermination+1, Ambition+2, Liberté +1
 (Germains)
 
 - Punir, emprisonner, frapper même n'est permis qu'aux prêtres ; ainsi les châtiments perdent leur amertume, et ils semblent ordonnés, non par le chef, mais par le dieu.
