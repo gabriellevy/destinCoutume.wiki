@@ -35,3 +35,5 @@ pas ajoutées :
 - Stabilité famille :plus cette stabilité est haute moins il y a de divorces et plus les gens prennent soin de leur famille
 
 - Patriarchie : plus cette carac est haute plus les hommes dominent dans la famille et le peuple en général. Si elle est négative ce sont les femmes qui ont la haute main.
+
+- Despotisme : tendance de ce peuple à créer des dirigeants très dominateurs et faibles en nombre voir uniques. Tendance aussi dans une certaine mesure à abuser de l'autorité et du pouvoir que possède un membre de ce peuple.
