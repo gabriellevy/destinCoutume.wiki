@@ -1,4 +1,7 @@
+Afficher le temps
+
 Assimiler les événements de coutume et le système d'effets/événements de Destin 
+ - Déterminer et appliquer la formule qui détermine qu'il est temps de choisir un cmdt ou pas (testSiTempsDeChoisirCmdt)
 
 Gérer la population (l'afficher la modifier, mettre fin au jeu si elle atteint <0...)
 
