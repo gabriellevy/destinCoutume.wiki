@@ -1,5 +1,7 @@
 Assimiler les événements de coutume et le système d'effets/événements de Destin 
 
+Gérer la population (l'afficher la modifier, mettre fin au jeu si elle atteint <0...)
+
 Arranger/finir la saisie de commandement
 
 Faire un système de saisie d'événement
