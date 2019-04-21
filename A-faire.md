@@ -1,4 +1,4 @@
-Afficher le temps
+créer une couche commandement par dessus les caracs (plus convéniente) ainsi qu'un système d'affichage associé
 
 Assimiler les événements de coutume et le système d'effets/événements de Destin 
  - Déterminer et appliquer la formule qui détermine qu'il est temps de choisir un cmdt ou pas (testSiTempsDeChoisirCmdt)
