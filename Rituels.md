@@ -1,4 +1,4 @@
-
+Ce sont les règles de la pratique de la religion. Ce qui touche aux Dieux, à leur nature, et à la manière de les honorer.
 
 Exemples : 
  - Quiconque ne suit pas mes commandements sera damné pour l'éternité en enfer.
@@ -19,3 +19,6 @@ Intégrité + 2, Cupidité -1
 
 - Un enfant devient un homme quand il reçoit ses armes.
 Agressivité+1, Courage+2, Intégrité+1
+
+- Tu n’auras pas d’autre Dieu que moi.
+Stabilité+2, Intégrité+1
