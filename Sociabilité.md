@@ -24,3 +24,7 @@ Sociabilité+1, Intégrité+1,
 - La parole donnée est sacrée.
 Détermination+2
 (germains, perses)
+
+- Un jour par semaine sera consacré à la famille à l'exclusion de tout travail.
+Stabilité moeurs+3, Intégrité+2
+(Chrétiens, juifs)
