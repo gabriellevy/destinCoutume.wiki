@@ -57,3 +57,7 @@ Patriarchie+2, Stabilité moeurs+1
 - Une fois dans leur vie, chaque femme doit se prostituer dans le temple de l'amour.
 Cupidité+1, Sensualité+2
 (Babyloniens)
+
+- Honore ton père et ta mère
+Stabilité moeurs+2, Intégrité+2
+(chrétiens, juifs...)
