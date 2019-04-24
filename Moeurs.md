@@ -61,3 +61,6 @@ Cupidité+1, Sensualité+2
 - Honore ton père et ta mère
 Stabilité moeurs+2, Intégrité+2
 (chrétiens, juifs...)
+
+- Tu ne commettras pas d’adultère.
+Stabilité moeurs +1
