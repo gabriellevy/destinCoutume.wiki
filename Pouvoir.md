@@ -45,3 +45,7 @@ Détermination+2 (==> comment signifier la force sans agressivité ?=> +1 carac 
 - Vienne l'heure des combats; modération, probité, sont les vertus de qui sera le plus fort.
 Agressivité+2, détermination+1
 (Germains)
+
+- Tu ne commettras pas de meurtre
+Sociabilité+1
+(chrétiens, juifs...)
