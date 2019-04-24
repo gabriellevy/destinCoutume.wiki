@@ -1,4 +1,9 @@
 
 
 - Tu ne commettras pas de vol.
-Sournoiserie - 1, Sociabilité+1, Ordre+2
+Honnêteté+2, Ordre+2
+(chrétiens, juifs)
+
+- Tu ne porteras pas de faux témoignage contre ton prochain.
+Honnêteté+2
+(chrétiens, juifs)
