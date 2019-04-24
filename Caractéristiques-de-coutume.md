@@ -38,3 +38,11 @@ Les caractéristiques primordiales de votre peuple au niveau coutume donc. ces c
 - Despotisme : tendance de ce peuple à créer des dirigeants très dominateurs et faibles en nombre voir uniques. Tendance aussi dans une certaine mesure à abuser de l'autorité et du pouvoir que possède un membre de ce peuple.
 
 - Liberté : tendance de ce peuple à refuser l'autorité. Amour de l'indépendance.
+
+Pas ajouté : 
+
+- Ordre
+
+- Honnêteté
+
+- Sens du devoir
