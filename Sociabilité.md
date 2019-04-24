@@ -28,3 +28,7 @@ Détermination+2
 - Un jour par semaine sera consacré à la famille à l'exclusion de tout travail.
 Stabilité moeurs+3, Intégrité+2
 (Chrétiens, juifs)
+
+- Tu ne convoiteras pas la femme de ton prochain. Tu ne convoiteras pas la maison de ton prochain, ni son champ, ni son serviteur, ni sa servante, ni son bœuf, ni son âne, ni rien de ce qui lui appartient.
+Stabilité+2
+(chétiens, juifs)
