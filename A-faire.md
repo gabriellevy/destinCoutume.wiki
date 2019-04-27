@@ -1,14 +1,14 @@
+Arranger/finir la saisie de commandement (plus dynamique)
+
 Assimiler les événements de coutume et le système d'effets/événements de Destin 
-- ajouter le choix d'appliquer un cmdt au peuple
+- ajouter le choix d'appliquer de supprimer un cmdt du peuple
 - Déterminer et appliquer la formule qui détermine qu'il est temps de choisir un cmdt ou pas (testSiTempsDeChoisirCmdt)
 
 Gérer la population (mettre fin au jeu si elle atteint <0...)
 
-Arranger/finir la saisie de commandement (plus dynamique)
-
 Faire un système de saisie d'événement
 
-Système de génèse de peuple (je crois avoir détaillé ça dans le cahier...?) comme premier événement
+Système de génèse de peuple comme premier événement
 
 
 -----------------
