@@ -1,7 +1,5 @@
 
-Assimiler les événements de coutume et le système d'effets/événements de Destin 
-- ajouter le choix de supprimer un cmdt du peuple
-- Déterminer et appliquer la formule qui détermine qu'il est temps de choisir un cmdt ou pas (testSiTempsDeChoisirCmdt)
+Déterminer et appliquer la formule qui détermine qu'il est temps de choisir un cmdt ou pas (testSiTempsDeChoisirCmdt)
 
 Gérer la population (mettre fin au jeu si elle atteint <0...)
 
@@ -10,6 +8,8 @@ Faire un système de saisie d'événement
 Système de génèse de peuple comme premier événement
 
 Entrer en BDD tous les commandements et événements qui trainent encore dans le wiki (et les effacer au fur et à mesure)
+
+Nettoyer le cycle de base de tous les textes informatifs non gameplay
 
 -----------------
 Bonus : 
