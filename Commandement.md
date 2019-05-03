@@ -11,6 +11,6 @@ Selon les caractéristiques du peuple ([générales ](carac_générales)ou de co
 # Structure
 Un commandement a 
  - un texte court d'une seule ligne
- - une liste d'améliorations de caractéristiques de coutume (toujours positive)
- - une description facultative à priori pas montrée aux joueurs mais bon on sait jamais
+ - une liste d'améliorations de caractéristiques de coutume (presque toujours positive)
+ - une description facultative à priori pas montrée aux joueurs mais bon on sait jamais. On eut mettre ici par exemple les peuples qui ont historiquemnt eu ce commandement
  - id de [domaine de loi divine](Domaine-de-loi-divine) associé (toujours un seul à priori)
