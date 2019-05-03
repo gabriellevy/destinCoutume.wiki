@@ -1,4 +1,4 @@
-La connaissance est un des [domaines divins.](Domaine-de-loi-divine)
+Les rituels sont un des [domaines divins.](Domaine-de-loi-divine)
 
 Ce sont les règles de la pratique de la religion. Ce qui touche aux Dieux, à leur nature, et à la manière de les honorer.
 
