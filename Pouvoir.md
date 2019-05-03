@@ -1,3 +1,5 @@
+La connaissance est un des [domaines divins.](Domaine-de-loi-divine)
+
 ## Exemples : 
 
 - La pitié est signe de faiblesse.
