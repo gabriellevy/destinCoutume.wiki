@@ -1,3 +1,5 @@
+La connaissance est un des [domaines divins.](Domaine-de-loi-divine)
+
 La richesse regroupe tout ce qui concerne l'argent, la possession, le commerce. Cela concerne aussi jusqu'à un certain point tout ce qui découle des société luxueuses comme l'habitat, l'habillement, les bijoux ou les spectacles chers.
 
 ## Exemples
