@@ -1,4 +1,4 @@
-La connaissance est un des [domaines divins.](Domaine-de-loi-divine)
+Les moeurs sont un des [domaines divins.](Domaine-de-loi-divine)
 
 ## Liste
 
