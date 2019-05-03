@@ -1,3 +1,4 @@
+Virer le concet de domaine divin ?
 
 Déterminer et appliquer la formule qui détermine qu'il est temps de choisir un cmdt ou pas (testSiTempsDeChoisirCmdt)
 
