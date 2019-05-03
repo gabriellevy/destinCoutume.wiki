@@ -1,4 +1,4 @@
-'Peuple' est ici à entendre au sens le plus large c'est à dire un groupe d'humain vaguement associé par un critère. Dans ce jeu le critère est la coutume plus ou moins matérialisée par une religion à commandements stricts. Ce peuple peut donc être sous la forme d'un pays centralisé, d'une tribu nomade ou d'une ethnie minoritaire dans un empire. En fait, ses commandements et leur nature auront tendance à le pousser dans des directions poussant à différentes identités de peuple, c'est ce qui sera amusant à générer et observer.
+'Peuple' est ici à entendre au sens le plus large c'est à dire un groupe d'humain associés par un critère fort. Dans ce jeu le critère est la coutume plus ou moins matérialisée par une list de commandements stricts quasi religieux. Ce peuple peut donc être sous la forme d'un pays centralisé, d'une tribu nomade ou d'une ethnie minoritaire dans un empire. En fait, ses commandements et leur nature auront tendance à le pousser dans des directions poussant à différentes identités de peuple, c'est ce qui sera amusant à générer et observer.
 
 
 Structure
