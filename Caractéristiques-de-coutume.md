@@ -1,4 +1,4 @@
-Les caractéristiques primordiales de votre peuple au niveau coutume donc. ces caractéristiques sont essentiellement (uniquement?) changées par les commandements que vous choisissez et ce sont ensuite elles qui vont affecter toutes les caractéristiques du peuple et déterminer son destin en conjonction avec des événements aléatoires.
+Ces caractéristiques sont uniquement changées par les commandements que vous choisissez et ce sont ensuite elles qui vont affecter toutes les caractéristiques du peuple et déterminer son destin en conjonction avec des événements aléatoires.
 ## Structure
  - id (chaîne de caractère)
  - nom
@@ -46,3 +46,5 @@ Pas ajouté :
 - Honnêteté
 
 - Sens du devoir
+
+=> il y en a sans doute d'autres non présentes ici mais présentes dans la BDD. Ce serait bien d'établir une liste plus ou moins définitive sans trop de redites ici.
