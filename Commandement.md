@@ -4,9 +4,9 @@ Ces commandements ne doivent pas être confondus avec les lois d'un pays. En eff
 
 Chaque commandement touche à un [domaine de loi divine](Domaine-de-loi-divine) particulier.
 
-Chaque commandement a divers effets sur le peuple.Le plus important est qu'il change ses [caractéristiques de coutume](Caract%C3%A9ristiques-de-coutume). Ce sont surtout ces caractéristiques qui déclencheront l'évolution du peuple vers une voie ou une autre.
+Du point de vue jouabilité le seul effet du commandement est de modifier les [caractéristiques de coutume](Caract%C3%A9ristiques-de-coutume) du peuple. Ce sont surtout ces caractéristiques qui déclencheront l'évolution du peuple vers une voie ou une autre.
 
-Selon les caractéristiques du peuple ([générales ](carac_générales)ou de coutume) des [événements ](événements )arriveront régulièrement. Ils afficheront de toute façon un texte et souvent ils changeront les caractéristiques du peuple ou du monde. es événements ne peuvent jamais changer les commandements ou les caractéristiques de coutume. Seul le joueur le peut.
+Selon les caractéristiques du peuple ([générales ](carac_générales)ou de coutume) des [événements ](événements )arriveront régulièrement. Ils afficheront de toute façon un texte et souvent ils changeront les caractéristiques du peuple ou du monde. Les événements ne peuvent jamais changer les commandements ou les caractéristiques de coutume. Seul le joueur le peut.
 
 # Structure
 Un commandement a 
