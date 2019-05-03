@@ -1,6 +1,8 @@
 Thèmes généraux sur lesquels les commandements s'appliquent.
 À priori chaque commandement ne s'applique qu'à un seul domaine.
 
+Au début je pensais avoir des idées gameplay pour que ce classement par domaine ait un sens mais plus j'avance plus je me dis qu'en fait il est inutile. À virer je pense...
+
 Domaines : 
 
 [Pouvoir](Pouvoir) (force, domination, charité, attitude envers les plus faibles)
