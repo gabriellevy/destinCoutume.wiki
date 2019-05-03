@@ -1,4 +1,4 @@
-La connaissance est un des [domaines divins.](Domaine-de-loi-divine)
+Le pouvoir est un des [domaines divins.](Domaine-de-loi-divine)
 
 ## Exemples : 
 
