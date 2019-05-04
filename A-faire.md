@@ -1,10 +1,10 @@
-Virer le concet de domaine divin ?
+Faire un système de saisie d'événement
+
+Système de sélection d'événement selon les caracs du peuple
 
 Déterminer et appliquer la formule qui détermine qu'il est temps de choisir un cmdt ou pas (testSiTempsDeChoisirCmdt)
 
 Gérer la population (mettre fin au jeu si elle atteint <0...)
-
-Faire un système de saisie d'événement
 
 Système de génèse de peuple comme premier événement
 
