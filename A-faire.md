@@ -1,7 +1,3 @@
-Faire un système de saisie d'événement
-
-Système de sélection d'événement selon les caracs du peuple
-
 Déterminer et appliquer la formule qui détermine qu'il est temps de choisir un cmdt ou pas (testSiTempsDeChoisirCmdt)
 
 Gérer la population (mettre fin au jeu si elle atteint <0...)
@@ -14,4 +10,4 @@ Nettoyer le cycle de base de tous les textes informatifs non gameplay
 
 -----------------
 Bonus : 
-Système d'analyse des caracs de coutume les plus utilisées et les moins utilisées. Voir si il y en a des supprimable car trop semblables ou juste opposées. Globalement faire une apsse sur ces caracs pour tenter de fixer définitivement leur dénomination
+Système d'analyse des caracs de coutume les plus utilisées et les moins utilisées. Voir si il y en a des supprimable car trop semblables ou juste opposées. Globalement faire une passesur ces caracs pour tenter de fixer définitivement leur dénomination
