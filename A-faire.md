@@ -1,4 +1,7 @@
 Déterminer et appliquer la formule qui détermine qu'il est temps de choisir un cmdt ou pas (testSiTempsDeChoisirCmdt)
+int tailleCycles = 20;
+periodicite = arrondiDessus(tempsPasse/tailleCycles)
+bool choix = ((tempsPasse - (periodicite-1) * tailleCycles) % periodicite) == 0; 
 
 Gérer la population (mettre fin au jeu si elle atteint <0...)
 
